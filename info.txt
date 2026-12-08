@@ -1,0 +1,27 @@
+//Common Routes (Resident and Security Guard)
+/Register
+/Login
+/Profile
+
+//Resident Routes
+
+/Visitors                  -----> View all visitors for my flat
+/Visitors/:id              -----> View a specific visitor
+/VisitorRequests           -----> View all pending visitor requests
+/ApproveVisitor/:id        -----> Approve a visitor request
+/RejectVisitor/:id         -----> Reject a visitor request
+/MyVisitorHistory          -----> View my visitor history
+/Flats/:flatNumber         -----> View my flat details
+
+
+//Security Guard Routes
+
+/AddVisitor                -----> Register a new visitor
+/Visitors                  -----> View all visitors
+/Visitors/:id              -----> View specific visitor details
+/SearchVisitor/:name       -----> Search for a visitor
+/TodayVisitors             -----> View today's visitors
+/CheckIn/:id               -----> Record visitor entry
+/CheckOut/:id              -----> Record visitor exit
+/AllVisitors               -----> View all visitor records
+/Flats                     -----> View all apartment flats
